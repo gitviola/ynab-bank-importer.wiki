@@ -1,0 +1,29 @@
+The FinTS / HBCI standard is mainly implemented by German banks.
+
+## Configuration:
+
+```yaml
+---
+ynab:
+  access_token: # (required) ynab access token
+  budget_id: # (required) budget_id
+  cash_account_id: # (optional)
+accounts:
+  - dumper: :fints
+    iban: # (required) iban of your bank account
+    ynab_id: # (required) account id in YNAB (last id in the URL)
+    fints_endpoint: # (required) see explanation
+    fints_blz: # (required) see explanation
+    username: # (required) your bank login
+    password: # (required) your bank password
+```
+
+## Explanation
+
+### `fints_endpoint`
+
+> The endpoint is the url is needed to communicate with your bank to fetch the recent transactions. You can find it out by looking for it on the internet. If you don't find the endpoint please contact me _(before the list was available online but the Deutsche Kreditwirtschaft decided to take it offline and require a registration with personal information) ynab-bank-importer@vioa.de_.
+
+### `fints_blz`
+
+> This is the routing number / Bankleitzahl of your bank. You can find it out on the bank's website.
