@@ -2,13 +2,15 @@
 
 You will need to obtain a personal access token. [Here is a tutorial on how to do it](https://api.youneedabudget.com/#personal-access-tokens).
 
+**You should not clone this project if you want to set it up using docker.**
+
 ## Setup
 
 1. Install **docker** on the raspberry pi. [Here is a tutorial](https://www.raspberrypi.org/blog/docker-comes-to-raspberry-pi/)
 
 2. Install **docker-compose** on the raspberry pi. [Check out **the last part** of this guide](https://withblue.ink/2017/12/31/yes-you-can-run-docker-on-raspbian.html).
 
-3. Create a `docker-compose.yml` file with [this content](https://raw.githubusercontent.com/schurig/ynab-bank-importer/master/docker-compose.rpi.yml) _(in case you cloned this repository this file will already exist and you can skip this step)_
+3. Create a `docker-compose.yml` file with [this content](https://raw.githubusercontent.com/schurig/ynab-bank-importer/master/docker-compose.rpi.yml)
 
 4. Create a `config.yml`
 
