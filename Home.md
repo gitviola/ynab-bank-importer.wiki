@@ -1,3 +1,11 @@
+## Ways to set up the script
+
+For now you will need to know something about technology and terminals in order to set up the script.
+
+* [Using docker](docker)
+* [Raspberry PI and docker](raspberry-pi-docker)
+* [Raspberry PI without docker](raspberry-pi-docker)
+
 ## Supported Dumpers
 
 * [FinTS / HBCI](FinTS---HBCI)
