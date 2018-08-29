@@ -2,7 +2,7 @@
 
 For now you will need to know something about technology and terminals in order to set up the script.
 
-* [Using docker](docker)
+* [Using docker](Setup-using-docker)
 * [Raspberry PI and docker](raspberry-pi-docker)
 * [Raspberry PI without docker](raspberry-pi-docker)
 
