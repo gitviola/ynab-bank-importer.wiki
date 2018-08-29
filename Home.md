@@ -1,0 +1,7 @@
+## Supported Dumpers
+
+* [FinTS / HBCI](fints-hbci)
+* [N26](n26)
+* [BBVA Spain](bbva-spain)
+
+Are you missing your bank? Please create an Issue so that we can have a look into a way to add support.
