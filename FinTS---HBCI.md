@@ -27,3 +27,11 @@ accounts:
 ### `fints_blz`
 
 > This is the routing number / Bankleitzahl of your bank. You can find it out on the bank's website.
+
+## Notes
+
+* Currently tested with: 
+  - [x] DKB
+  - [x] ING-DiBa
+* **!!! If you change your online banking password** please don't run the importer with the wrong password. Your bank might lock your account if there are too many failed login attempts.
+* It currently fetches the transactions from the last 35 days. Please open an issue or PR if you want to change this.
