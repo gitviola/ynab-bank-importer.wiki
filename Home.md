@@ -3,8 +3,8 @@
 For now you will need to know something about technology and terminals in order to set up the script.
 
 * [Using docker](Setup-using-docker)
-* [Raspberry PI and docker](raspberry-pi-docker)
-* [Raspberry PI without docker](raspberry-pi-docker)
+* [Raspberry PI and docker](Raspberry-PI-using-Docker)
+* [Raspberry PI without docker](Raspberry-PI-without-docker)
 
 ## Supported Dumpers
 
