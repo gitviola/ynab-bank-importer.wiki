@@ -1,6 +1,6 @@
 ## Supported Dumpers
 
-* [FinTS / HBCI](fints-hbci)
+* [FinTS / HBCI](FinTS---HBCI)
 * [N26](n26)
 * [BBVA Spain](bbva-spain)
 
