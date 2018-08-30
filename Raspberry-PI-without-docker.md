@@ -10,7 +10,9 @@ You will need to obtain a personal access token. [Here is a tutorial on how to d
 
 3. Clone this repository: `git clone git@github.com:schurig/ynab-bank-importer.git` and go in it `cd ynab-bank-importer`
 
-4. Create a `config.yml`
+4. Install the dependencies with `bundle install`
+
+5. Create a `config.yml`
 
 ```yaml
 ---
