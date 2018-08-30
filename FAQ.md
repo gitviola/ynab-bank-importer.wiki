@@ -15,3 +15,7 @@ Yes it will. This is because we don't fetch your entered YNAB transactions. What
 This depends on the Dumper. For N26 only the last 100 transactions will be imported. For the other dumpers it will take the transactions from the last 30 days.
 
 > Note: The idea here is that the script is ran on a regular bases so you don't miss any transactions. The limit is set to not accidentally mess up your entire budget in case something goes wrong _(even through we don't expect anything to go wrong)_. Would be pretty bad if you would have to fix all your transactions from the last 3 years, no? That's why we decided to only take the last 30 days or last 100 transactions.
+
+## How do I find out the `fints_endpoint` for the FinTS / HBIC dumper?
+
+You can find out more about that on the [FinTS / HBIC documentation](https://github.com/schurig/ynab-bank-importer/wiki/FinTS---HBCI#fints_endpoint).
