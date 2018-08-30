@@ -1,3 +1,7 @@
+## FAQ
+
+Check out the [FAQ page](faq).
+
 ## Ways to set up the script
 
 For now you will need to know something about technology and terminals in order to set up the script.
@@ -13,7 +17,3 @@ For now you will need to know something about technology and terminals in order 
 * [BBVA Spain](bbva-spain)
 
 Are you missing your bank? Please create an Issue so that we can have a look into a way to add support.
-
-## FAQ
-
-Check out the [FAQ page](faq).
