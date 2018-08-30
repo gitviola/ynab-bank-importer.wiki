@@ -16,4 +16,4 @@ Are you missing your bank? Please create an Issue so that we can have a look int
 
 ## FAQ
 
-[Check out the FAQ](faq)
+Check out the [FAQ page](faq).
