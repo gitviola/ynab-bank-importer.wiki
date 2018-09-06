@@ -1,0 +1,1 @@
+_Do you think something is missing here or incorrect here? Please [open an issue](https://github.com/schurig/ynab-bank-importer/issues/new) for it to be addressed._
