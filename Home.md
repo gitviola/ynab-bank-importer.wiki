@@ -17,3 +17,8 @@ Are you missing your bank? Please create an Issue so that we can have a look int
 ## FAQ
 
 Check out the [FAQ page](faq).
+
+## Alternatives
+
+**[Monzo to YNAB](https://monzo-to-ynab.ashleyhindle.com/)**
+> Monzo is a UK based bank. This tool allows you to get transactions imported in YNAB in realtime.
