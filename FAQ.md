@@ -10,7 +10,7 @@ Yes it will. This is because we don't fetch your entered YNAB transactions. What
 
 > Recommended approach: When you imported the transactions they won't be cleared. That means that you can reject the ones that you already entered manually and approve the ones you don't have yet.
 
-## How far in the past will the script import my transactions
+## How far in the past will the script import my transactions?
 
 This depends on the Dumper. For N26 only the last 100 transactions will be imported. For the other dumpers it will take the transactions from the last 30 days.
 
