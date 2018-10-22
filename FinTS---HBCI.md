@@ -14,7 +14,7 @@ accounts:
     ynab_id: # (required) account id in YNAB (last id in the URL)
     fints_endpoint: # (required) see explanation
     fints_blz: # (required) see explanation
-    username: # (required) your bank login --> Important: needs to be written in quotes
+    username: # (required) your bank login (If your username starts with a zero please use quotes)
     password: # (required) your bank password
 ```
 
