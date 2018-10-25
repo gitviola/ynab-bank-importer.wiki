@@ -8,7 +8,7 @@ For now you will need to know something about technology and terminals in order 
 
 ## Supported Dumpers
 
-* [FinTS / HBCI](FinTS---HBCI)
+* [FinTS / HBCI](FinTS---HBCI) _(most German and Austrian banks)_
 * [N26](n26)
 * [BBVA Spain](bbva-spain)
 
