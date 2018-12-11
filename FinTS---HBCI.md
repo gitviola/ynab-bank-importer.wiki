@@ -24,7 +24,7 @@ accounts:
 
 > The endpoint is the url is needed to communicate with your bank to fetch the recent transactions. You can find it out by looking for it on the internet. If you don't find the endpoint please contact me and write me your BLZ (Bankleitzahl) ynab-bank-importer@vioa.de.
 
-> _(before the list was available online but the Deutsche Kreditwirtschaft decided to take it offline and require a registration with personal information, more info [here](https://www.hbci-zka.de/register/hersteller.htm))_.
+> _(some time ago the list was available online but the Deutsche Kreditwirtschaft decided to take it offline and require a registration with personal information, more info [here](https://www.hbci-zka.de/register/hersteller.htm))_.
 
 ### `fints_blz`
 
