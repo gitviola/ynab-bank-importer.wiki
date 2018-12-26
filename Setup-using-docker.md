@@ -28,11 +28,11 @@ Example: [`config.sample.yml`](https://github.com/schurig/ynab-bank-importer/blo
 
 ## Run the script
 
-`docker-compose pull importer && docker-compose run importer`
+`docker-compose pull importer && docker-compose run --rm importer`
 
 ## Automate it
 
 ```sh
 # you might need to adjust the path to the project and to the docker-compose executable here
-*/15 * * * * cd /home/youruser/.ynab-bank-importer && /usr/local/bin/docker-compose run importer | mail -s "YNAB importer failed" youremail@example.com
+*/15 * * * * cd /home/youruser/.ynab-bank-importer && /usr/local/bin/docker-compose run --rm importer | mail -s "YNAB importer failed" youremail@example.com
 ```
