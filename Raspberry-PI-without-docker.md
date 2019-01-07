@@ -30,6 +30,8 @@ accounts:
 
 Example: [`config.sample.yml`](https://github.com/schurig/ynab-bank-importer/blob/master/config.sample.yml) or have a look in the [documentation of each dumper](https://github.com/schurig/ynab-bank-importer/wiki#supported-dumpers).
 
+_The values should be written in quotes. For example `password: "!mySuperSecret%Password^374"`_.
+
 ## Run the script
 
 `ruby run.rb`
