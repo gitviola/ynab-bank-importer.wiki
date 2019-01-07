@@ -18,6 +18,8 @@ accounts:
     password: # (required) your bbva password
 ```
 
+_The values should be written in quotes. For example `password: "!mySuperSecret%Password^374"`_.
+
 ## Explanation
 
 The field `payee` will be populated with `N/A` in YNAB because it's currently not possible to get the payee name through the API.
