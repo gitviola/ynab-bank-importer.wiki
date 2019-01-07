@@ -18,6 +18,8 @@ accounts:
     password: # (required) your bank password
 ```
 
+_The values should be written in quotes. For example `password: "!mySuperSecret%Password^374"`_.
+
 ## Explanation
 
 ### `fints_endpoint`
