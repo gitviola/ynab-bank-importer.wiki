@@ -39,6 +39,7 @@ _The values should be written in quotes. For example `password: "!mySuperSecret%
   - [x] ING-DiBa
   - [x] Sparkasse
   - [x] Comdirect
+  - [x] Volksbank (Gronau-Ahaus)
 * **!!! If you change your online banking password** please don't run the importer with the wrong password. Your bank might lock your account if there are too many failed login attempts.
 * It currently fetches the transactions from the last 35 days. Please open an issue or PR if you want to change this.
 * It might happen that the memo field contains not very useful data. This depends on your bank. Some didn't implement the standard correctly. Let's wait for the PSD2 by the end of 2019 to have an european-wide standard.
