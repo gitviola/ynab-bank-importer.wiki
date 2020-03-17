@@ -42,5 +42,5 @@ You can setup a cronjob and run this command every 15 minutes. Here is an exampl
 
 ```sh
 # you might need to adjust the path to the project and to the docker-compose executable here
-*/15 * * * * cd /home/pi/ynab-bank-importer && /usr/local/bin/docker-compose run importer | mail -s "YNAB importer failed" youremail@example.com
+*/15 * * * * cd /home/pi/ynab-bank-importer && /usr/local/bin/docker-compose run importer || mail -s "YNAB importer failed" youremail@example.com
 ```
