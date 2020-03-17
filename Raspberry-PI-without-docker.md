@@ -40,5 +40,5 @@ _The values should be written in quotes. For example `password: "!mySuperSecret%
 
 ```sh
 # you might need to adjust the path to the project and to the ruby executable here
-*/15 * * * * cd /home/pi/ynab-bank-importer && /home/pi/.rbenv/shims/ruby run.rb | mail -s "YNAB importer failed" youremail@example.com
+*/15 * * * * cd /home/pi/ynab-bank-importer && /home/pi/.rbenv/shims/ruby run.rb || mail -s "YNAB importer failed" youremail@example.com
 ```
